@@ -10,13 +10,13 @@
     },
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "linkedin.aditya.wiki" }],
+      "has": [{ "type": "host", "value": "lnkd.aditya.wiki" }],
       "destination": "https://www.linkedin.com/in/aditya-raj-pandey-815248230/",
       "permanent": false
     },
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "github.aditya.wiki" }],
+      "has": [{ "type": "host", "value": "gh.aditya.wiki" }],
       "destination": "https://github.com/Aditya23770",
       "permanent": false
     }
