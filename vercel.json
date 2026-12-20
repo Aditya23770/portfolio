@@ -3,19 +3,19 @@
   "cleanUrls": false,
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [{ "type": "host", "value": "resume.aditya.wiki" }],
       "destination": "https://aditya.wiki/assets/Aditya-Raj-Pandey-Resume.pdf",
       "permanent": false
     },
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [{ "type": "host", "value": "lnkd.aditya.wiki" }],
       "destination": "https://www.linkedin.com/in/aditya-raj-pandey-815248230/",
       "permanent": false
     },
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [{ "type": "host", "value": "gh.aditya.wiki" }],
       "destination": "https://github.com/Aditya23770",
       "permanent": false
