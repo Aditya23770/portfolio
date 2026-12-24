@@ -345,6 +345,10 @@ ul { list-style: none; }
 .exp-card__block h4 { font-size: .8rem; text-transform: uppercase; letter-spacing: .1em; color: var(--accent); margin-bottom: .6rem; }
 .exp-card ul li, .por-card ul li { position: relative; padding-left: 1.1rem; margin-bottom: .45rem; color: var(--muted); }
 .exp-card ul li::before, .por-card ul li::before { content: ""; position: absolute; left: 0; top: .65em; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+/* Badges and tags are pills, not bullet points: no dot, no bullet indent */
+.exp-card .award-badges li::before, .exp-card .tags li::before { content: none; }
+.exp-card .award-badges li { padding-left: 0; margin-bottom: 0; }
+.exp-card .tags li { padding-left: .7rem; margin-bottom: 0; }
 .exp-card ul li strong { color: var(--fg); font-weight: 600; }
 .exp-card--compact > ul { margin-top: .9rem; }
 
