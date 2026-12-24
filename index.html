@@ -328,18 +328,49 @@
 
         <div class="projects">
 
-          <article class="project reveal">
-            <div class="project__head">
-              <h3 class="project__title">TrustLedger — Open-source KYB Tool</h3>
-              <div class="project__links">
-                <a href="https://github.com/Aditya23770/kyb-tool-mcp" target="_blank" rel="noopener" aria-label="GitHub repository">
-                  <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 20 4.8 4.9 4.9 0 0 0 19.9 1S18.7.6 16 2.5a13.4 13.4 0 0 0-7 0C6.3.6 5.1 1 5.1 1A4.9 4.9 0 0 0 5 4.8a5.2 5.2 0 0 0-1.5 3.7c0 5.2 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-.9 2.6V22"/></svg>
-                </a>
-              </div>
+          <article class="project project--hero project--lead reveal">
+            <h3 class="project__title">Vaidya — Ask a Database in Plain English</h3>
+            <p class="summary">An <strong>AI data agent</strong> for a demo hospital database. Ask a question and get a written answer, the rows and the SQL behind it, in about <strong>3 seconds</strong>.</p>
+            <details class="more"><summary><span class="more__open">See more</span><span class="more__close">See less</span></summary><ul><li>A three-step <strong>LLM agent</strong> understands the question, writes and runs the SQL, then streams the answer.</li><li>A <strong>SQL guard</strong> checks every query, so it can only read data and never change it.</li><li>Finds the right tables with <strong>RAG on pgvector</strong> across a 19-table Postgres database.</li><li>Has its own evals for <strong>accuracy, speed and guardrails</strong>, and prompt caching reuses 82% of input tokens.</li></ul></details>
+            <ul class="tags"><li>Python</li><li>FastAPI</li><li>LLM Agents</li><li>Text-to-SQL</li><li>RAG</li><li>pgvector</li><li>PostgreSQL (Neon)</li><li>Redis (Upstash)</li><li>SQLAlchemy</li><li>sqlglot</li><li>Together AI (GLM)</li><li>Vercel</li></ul>
+            <div class="project__actions">
+              <a class="btn btn--solid btn--sm" href="https://vaidya.aditya.wiki" target="_blank" rel="noopener" aria-label="Vaidya website">
+                <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg> Website
+              </a>
+              <a class="btn btn--ghost btn--sm" href="https://github.com/Aditya23770/llm-sql-chatbot" target="_blank" rel="noopener" aria-label="Vaidya GitHub repository">
+                <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 20 4.8 4.9 4.9 0 0 0 19.9 1S18.7.6 16 2.5a13.4 13.4 0 0 0-7 0C6.3.6 5.1 1 5.1 1A4.9 4.9 0 0 0 5 4.8a5.2 5.2 0 0 0-1.5 3.7c0 5.2 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-.9 2.6V22"/></svg> GitHub
+              </a>
             </div>
-            <p class="summary">An <strong>open-source</strong> tool that checks if a UK business is safe to onboard, then says Approve, Escalate or Reject.</p>
-            <details class="more"><summary><span class="more__open">See more</span><span class="more__close">See less</span></summary><ul><li>Checks <strong>Companies House</strong>, <strong>OFAC and UN sanctions</strong> and the company website.</li><li>Runs as an <strong>MCP server</strong> for AI agents, plus a CLI and Python API on <strong>PyPI</strong>.</li><li>Catches <strong>99.4%</strong> of sanctioned names with <strong>0.04%</strong> false matches on 5,000 real UK firms.</li></ul></details>
-            <ul class="tags"><li>Python</li><li>MCP</li><li>AI Agents</li><li>Pydantic</li><li>RapidFuzz</li><li>GitHub Actions</li><li>PyPI</li></ul>
+          </article>
+
+          <article class="project project--hero reveal">
+            <h3 class="project__title">Saunter — AI Day-Out Planner</h3>
+            <p class="summary">An <strong>AI agent</strong> that turns one sentence, like your city, budget and mood, into a timed day plan with real places, weather and costs.</p>
+            <details class="more"><summary><span class="more__open">See more</span><span class="more__close">See less</span></summary><ul><li>Five agents run in order, with a <strong>ReAct planner</strong> that calls tools for places, food, events and weather.</li><li>Code checks every plan for <strong>budget, time, diet and opening hours</strong>, and sends problems back to be fixed.</li><li>Change it by chatting, swap a single stop, or share the plan as a link.</li><li>Falls back to a rule-based planner if the model fails, and is tested on a <strong>35-question</strong> regression set.</li></ul></details>
+            <ul class="tags"><li>Python</li><li>FastAPI</li><li>AI Agents</li><li>ReAct</li><li>Tool Calling</li><li>Pydantic</li><li>Redis</li><li>OpenStreetMap</li><li>Open-Meteo</li><li>Firecrawl</li><li>GitHub Actions</li><li>Vercel</li></ul>
+            <div class="project__actions">
+              <a class="btn btn--solid btn--sm" href="https://saunter.aditya.wiki" target="_blank" rel="noopener" aria-label="Saunter website">
+                <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg> Website
+              </a>
+              <a class="btn btn--ghost btn--sm" href="https://github.com/Aditya23770/saturday-planner" target="_blank" rel="noopener" aria-label="Saunter GitHub repository">
+                <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 20 4.8 4.9 4.9 0 0 0 19.9 1S18.7.6 16 2.5a13.4 13.4 0 0 0-7 0C6.3.6 5.1 1 5.1 1A4.9 4.9 0 0 0 5 4.8a5.2 5.2 0 0 0-1.5 3.7c0 5.2 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-.9 2.6V22"/></svg> GitHub
+              </a>
+            </div>
+          </article>
+
+          <article class="project project--hero reveal">
+            <h3 class="project__title">TrustLedger — Open-source KYB MCP Tool</h3>
+            <p class="summary">An <strong>MCP server</strong> that lets Claude and other AI assistants check if a UK business is safe to onboard, then says Approve, Escalate or Reject with evidence.</p>
+            <details class="more"><summary><span class="more__open">See more</span><span class="more__close">See less</span></summary><ul><li>Checks <strong>Companies House</strong>, <strong>OFAC and UN sanctions</strong> and the company website.</li><li>Add it to Claude by URL through a hosted connector, or install it from <strong>PyPI</strong> as a CLI and Python library.</li><li>Fixed rules make the decision, not the LLM, so every result can be repeated and audited.</li><li>Catches <strong>99.4%</strong> of sanctioned names, with <strong>0.04%</strong> false matches on 5,000 real UK firms.</li></ul></details>
+            <ul class="tags"><li>Python</li><li>MCP</li><li>Pydantic</li><li>RapidFuzz</li><li>httpx</li><li>Starlette</li><li>Docker</li><li>Google Cloud Run</li><li>GitHub Actions</li><li>PyPI (uv)</li><li>pytest</li><li>mypy</li></ul>
+            <div class="project__actions">
+              <a class="btn btn--solid btn--sm" href="https://kyb-tool-mcp-website.vercel.app/" target="_blank" rel="noopener" aria-label="TrustLedger website">
+                <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg> Website
+              </a>
+              <a class="btn btn--ghost btn--sm" href="https://github.com/Aditya23770/kyb-tool-mcp" target="_blank" rel="noopener" aria-label="TrustLedger GitHub repository">
+                <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 20 4.8 4.9 4.9 0 0 0 19.9 1S18.7.6 16 2.5a13.4 13.4 0 0 0-7 0C6.3.6 5.1 1 5.1 1A4.9 4.9 0 0 0 5 4.8a5.2 5.2 0 0 0-1.5 3.7c0 5.2 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-.9 2.6V22"/></svg> GitHub
+              </a>
+            </div>
           </article>
 
           <article class="project reveal">
@@ -353,21 +384,7 @@
             </div>
             <p class="summary">Sends personalised emails in bulk from a CSV, with a web dashboard.</p>
             <details class="more"><summary><span class="more__open">See more</span><span class="more__close">See less</span></summary><ul><li>Rotates templates and adds delays between sends.</li><li>Skips contacts already emailed and attaches a PDF.</li><li>Deployed on <strong>PythonAnywhere</strong> with logging.</li></ul></details>
-            <ul class="tags"><li>Flask</li><li>Python</li><li>SMTP</li><li>PythonAnywhere</li></ul>
-          </article>
-
-          <article class="project reveal">
-            <div class="project__head">
-              <h3 class="project__title">LLM-Powered SQL Chatbot</h3>
-              <div class="project__links">
-                <a href="https://github.com/Aditya23770/llm-sql-chatbot" target="_blank" rel="noopener" aria-label="GitHub repository">
-                  <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 20 4.8 4.9 4.9 0 0 0 19.9 1S18.7.6 16 2.5a13.4 13.4 0 0 0-7 0C6.3.6 5.1 1 5.1 1A4.9 4.9 0 0 0 5 4.8a5.2 5.2 0 0 0-1.5 3.7c0 5.2 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-.9 2.6V22"/></svg>
-                </a>
-              </div>
-            </div>
-            <p class="summary">Turns plain-English questions into <strong>SQL</strong> queries and runs them.</p>
-            <details class="more"><summary><span class="more__open">See more</span><span class="more__close">See less</span></summary><ul><li>Checks a <strong>Redis</strong> cache, finds the schema in <strong>ChromaDB</strong>, then asks an <strong>LLM</strong>.</li><li>Caches similar questions so repeats are faster.</li><li><strong>React</strong> dashboard on a <strong>FastAPI</strong> backend.</li></ul></details>
-            <ul class="tags"><li>FastAPI</li><li>PostgreSQL</li><li>Redis</li><li>ChromaDB</li><li>LLMs</li><li>React</li></ul>
+            <ul class="tags"><li>Python</li><li>Flask</li><li>Pandas</li><li>yagmail</li><li>Gmail SMTP</li><li>PythonAnywhere</li></ul>
           </article>
 
           <article class="project reveal">
@@ -381,7 +398,7 @@
             </div>
             <p class="summary">Finds unusual readings in <strong>370k+</strong> industrial sensor records.</p>
             <details class="more"><summary><span class="more__open">See more</span><span class="more__close">See less</span></summary><ul><li>Used <strong>DBSCAN</strong> clustering on 3 years of data.</li><li>Tuned it with k-distance and silhouette scores.</li><li>Found pressure and temperature faults.</li></ul></details>
-            <ul class="tags"><li>Python</li><li>DBSCAN</li><li>scikit-learn</li><li>Pandas</li></ul>
+            <ul class="tags"><li>Python</li><li>DBSCAN</li><li>scikit-learn</li><li>Pandas</li><li>NumPy</li><li>Matplotlib</li><li>Seaborn</li></ul>
           </article>
 
           <article class="project reveal">
@@ -395,7 +412,7 @@
             </div>
             <p class="summary">Collects box-office data for <strong>3000+ movies</strong> into a clean dataset.</p>
             <details class="more"><summary><span class="more__open">See more</span><span class="more__close">See less</span></summary><ul><li>Scrapes the-numbers.com using parallel threads.</li><li>Adds details from the <strong>TMDB API</strong>.</li><li>Cleans and saves everything to CSV.</li></ul></details>
-            <ul class="tags"><li>Python</li><li>BeautifulSoup</li><li>ETL</li><li>TMDB API</li></ul>
+            <ul class="tags"><li>Python</li><li>BeautifulSoup</li><li>Requests</li><li>Pandas</li><li>Multithreading</li><li>ETL</li><li>TMDB API</li></ul>
           </article>
         </div>
       </div>
@@ -412,18 +429,23 @@
         <div class="skills">
 
           <div class="skill-card reveal">
-            <h3>Languages &amp; Backend</h3>
-            <ul class="tags"><li>Python</li><li>Java</li><li>JavaScript</li><li>SQL</li><li>Data Structures &amp; Algorithms</li><li>FastAPI</li><li>Flask</li><li>Pydantic</li><li>Async Python (httpx)</li><li>pytest</li><li>PostgreSQL</li><li>Redis</li><li>Git</li></ul>
+            <h3>AI, ML &amp; GenAI</h3>
+            <ul class="tags"><li>LLMs (OpenAI / Claude / Llama / GLM)</li><li>AI Agents</li><li>ReAct &amp; Tool Calling</li><li>MCP (Model Context Protocol)</li><li>RAG</li><li>Text-to-SQL</li><li>LangChain</li><li>LangGraph</li><li>Prompt Engineering</li><li>Prompt Caching</li><li>LLM Guardrails</li><li>LLM Evaluation</li><li>PyTorch</li><li>scikit-learn</li><li>Hugging Face Transformers</li><li>FinBERT</li><li>MuRIL</li><li>SpaCy</li><li>GLiNER</li><li>NER</li></ul>
           </div>
 
           <div class="skill-card reveal">
-            <h3>AI, ML &amp; GenAI</h3>
-            <ul class="tags"><li>PyTorch</li><li>scikit-learn</li><li>Hugging Face Transformers</li><li>FinBERT</li><li>MuRIL</li><li>SpaCy</li><li>GLiNER</li><li>NER</li><li>LLMs (OpenAI / Claude / Llama)</li><li>RAG</li><li>LangChain</li><li>LangGraph</li><li>MCP (Model Context Protocol)</li><li>Agentic AI</li><li>Prompt Engineering</li><li>LLM Evaluation</li><li>FAISS</li><li>ChromaDB</li></ul>
+            <h3>Languages &amp; Backend</h3>
+            <ul class="tags"><li>Python</li><li>Java</li><li>JavaScript</li><li>SQL</li><li>Data Structures &amp; Algorithms</li><li>FastAPI</li><li>Flask</li><li>Pydantic</li><li>SQLAlchemy</li><li>Async Python (httpx)</li><li>Streaming APIs</li><li>pytest</li><li>mypy</li><li>Ruff</li></ul>
+          </div>
+
+          <div class="skill-card reveal">
+            <h3>Data &amp; Retrieval</h3>
+            <ul class="tags"><li>PostgreSQL</li><li>pgvector</li><li>Redis</li><li>ChromaDB</li><li>FAISS</li><li>Pandas</li><li>NumPy</li><li>ETL</li><li>Web Scraping (BeautifulSoup)</li><li>Firecrawl</li><li>RapidFuzz</li><li>Unstructured.io</li></ul>
           </div>
 
           <div class="skill-card reveal">
             <h3>Tools &amp; Platforms</h3>
-            <ul class="tags"><li>MCP Servers</li><li>GitHub Actions CI/CD</li><li>PyPI (uv)</li><li>Docker</li><li>Streamlit</li><li>RapidFuzz</li><li>Unstructured.io</li><li>Vercel</li></ul>
+            <ul class="tags"><li>Git</li><li>GitHub Actions CI/CD</li><li>Docker</li><li>Google Cloud Run</li><li>Vercel</li><li>Neon</li><li>Upstash</li><li>Together AI</li><li>PyPI (uv)</li><li>Streamlit</li></ul>
           </div>
 
           <div class="skill-card reveal">

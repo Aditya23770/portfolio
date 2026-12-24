@@ -10,7 +10,7 @@
           "value": "resume.aditya.wiki"
         }
       ],
-      "destination": "https://aditya.wiki/assets/Aditya-Raj-Pandey-Resume.pdf",
+      "destination": "https://aditya.wiki/assets/AdityaRajPandey.pdf",
       "permanent": false
     },
     {
@@ -33,6 +33,11 @@
         }
       ],
       "destination": "https://github.com/Aditya23770",
+      "permanent": false
+    },
+    {
+      "source": "/assets/Aditya-Raj-Pandey-Resume.pdf",
+      "destination": "/assets/AdityaRajPandey.pdf",
       "permanent": false
     }
   ],
@@ -59,7 +64,7 @@
       ]
     },
     {
-      "source": "/assets/Aditya-Raj-Pandey-Resume.pdf",
+      "source": "/assets/AdityaRajPandey.pdf",
       "headers": [
         {
           "key": "Content-Type",
@@ -67,7 +72,7 @@
         },
         {
           "key": "Content-Disposition",
-          "value": "inline; filename=\"Aditya-Raj-Pandey-Resume.pdf\""
+          "value": "inline; filename=\"AdityaRajPandey.pdf\""
         },
         {
           "key": "Cache-Control",
